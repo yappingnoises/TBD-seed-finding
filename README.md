@@ -16,3 +16,5 @@ To get the seed map, just run this command below
 
 ```
 
+If you do not get any matches, try and tweak with the parameters in `SeedSearchRequirements.java`.
+
